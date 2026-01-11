@@ -101,6 +101,7 @@ const translations: Record<Language, Record<string, string>> = {
     'common.completed': 'finalizate',
     'common.startDate': 'Data început',
     'common.endDate': 'Data sfârșit',
+    'common.comparedToYesterday': 'față de ieri',
     
     // Settings
     'settings.title': 'Setări',
@@ -186,6 +187,7 @@ const translations: Record<Language, Record<string, string>> = {
     'appointments.validation.selectService': 'Selectează un serviciu',
     'appointments.validation.selectDate': 'Selectează o dată',
     'appointments.validation.enterTime': 'Introdu ora',
+    'appointments.noAppointmentsToday': 'Nu ai programări pentru azi',
     
     // Clients
     'clients.title': 'Clienți',
@@ -286,6 +288,7 @@ const translations: Record<Language, Record<string, string>> = {
     'common.completed': 'завершено',
     'common.startDate': 'Дата начала',
     'common.endDate': 'Дата окончания',
+    'common.comparedToYesterday': 'по сравнению с вчера',
     
     // Settings
     'settings.title': 'Настройки',
@@ -371,6 +374,7 @@ const translations: Record<Language, Record<string, string>> = {
     'appointments.validation.selectService': 'Выберите услугу',
     'appointments.validation.selectDate': 'Выберите дату',
     'appointments.validation.enterTime': 'Введите время',
+    'appointments.noAppointmentsToday': 'На сегодня записей нет',
     
     // Clients
     'clients.title': 'Клиенты',
@@ -471,6 +475,7 @@ const translations: Record<Language, Record<string, string>> = {
     'common.completed': 'completed',
     'common.startDate': 'Start date',
     'common.endDate': 'End date',
+    'common.comparedToYesterday': 'compared to yesterday',
     
     // Settings
     'settings.title': 'Settings',
@@ -556,6 +561,7 @@ const translations: Record<Language, Record<string, string>> = {
     'appointments.validation.selectService': 'Select a service',
     'appointments.validation.selectDate': 'Select a date',
     'appointments.validation.enterTime': 'Enter time',
+    'appointments.noAppointmentsToday': 'No appointments for today',
     
     // Clients
     'clients.title': 'Clients',

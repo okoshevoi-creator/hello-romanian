@@ -5,6 +5,7 @@ import { Appointment } from '@/types';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import CompleteAppointmentDialog from '@/components/appointments/CompleteAppointmentDialog';
+import { useSettings } from '@/context/SettingsContext';
 
 interface TodayAppointmentsProps {
   appointments: Appointment[];
@@ -12,6 +13,7 @@ interface TodayAppointmentsProps {
 }
 
 const TodayAppointments = ({ appointments, onEdit }: TodayAppointmentsProps) => {
+  const { t } = useSettings();
   const [completeDialogOpen, setCompleteDialogOpen] = useState(false);
   const [selectedAppointment, setSelectedAppointment] = useState<Appointment | null>(null);
 
@@ -40,7 +42,7 @@ const TodayAppointments = ({ appointments, onEdit }: TodayAppointmentsProps) => 
           animate={{ opacity: 1 }}
           className="text-center py-8 text-muted-foreground"
         >
-          <p className="text-sm">Nu ai programări pentru azi</p>
+          <p className="text-sm">{t('appointments.noAppointmentsToday')}</p>
         </motion.div>
       ) : (
         appointments.map((appointment, index) => (
