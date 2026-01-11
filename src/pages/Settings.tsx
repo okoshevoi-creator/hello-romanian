@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Settings as SettingsIcon, Sun, Moon, Palette, Globe, FolderOpen, Plus, Pencil, Trash2, Download, Upload } from 'lucide-react';
+import PageHeader from '@/components/layout/PageHeader';
 import { motion } from 'framer-motion';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -139,18 +140,10 @@ const Settings = () => {
 
   return (
     <div className="min-h-screen bg-background pb-24">
-      <header className="bg-card/80 backdrop-blur-md border-b border-border sticky top-0 z-40">
-        <div className="container py-4">
-          <div className="flex items-center gap-3">
-            <div className="p-2 rounded-xl bg-primary/10">
-              <SettingsIcon className="h-5 w-5 text-primary" />
-            </div>
-            <h1 className="text-xl font-display font-semibold">{t('settings.title')}</h1>
-          </div>
-        </div>
-      </header>
+      <div className="px-4 pt-12">
+        <PageHeader title={t('settings.title')} />
 
-      <main className="container py-4 space-y-4">
+        <main className="space-y-4">
         <Tabs defaultValue="appearance" className="w-full">
           <TabsList className="grid w-full grid-cols-3">
             <TabsTrigger value="appearance" className="text-xs">
@@ -384,6 +377,7 @@ const Settings = () => {
           </TabsContent>
         </Tabs>
       </main>
+      </div>
 
       {/* Category Dialog */}
       <Dialog open={categoryDialogOpen} onOpenChange={setCategoryDialogOpen}>
