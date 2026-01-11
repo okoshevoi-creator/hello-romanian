@@ -1,7 +1,6 @@
 import { ReactNode } from 'react';
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
-import { useSettings } from '@/context/SettingsContext';
 
 interface StatCardProps {
   title: string;
@@ -11,14 +10,13 @@ interface StatCardProps {
   trend?: {
     value: number;
     isPositive: boolean;
+    label?: string;
   };
   className?: string;
   delay?: number;
 }
 
 const StatCard = ({ title, value, subtitle, icon, trend, className, delay = 0 }: StatCardProps) => {
-  const { t } = useSettings();
-  
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -49,7 +47,7 @@ const StatCard = ({ title, value, subtitle, icon, trend, className, delay = 0 }:
                 trend.isPositive ? 'text-sage' : 'text-destructive'
               )}
             >
-              {trend.isPositive ? '+' : ''}{trend.value}% {t('common.comparedToYesterday')}
+              {trend.isPositive ? '+' : ''}{trend.value}%{trend.label ? ` ${trend.label}` : ''}
             </p>
           )}
         </div>

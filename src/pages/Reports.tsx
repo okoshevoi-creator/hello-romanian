@@ -288,7 +288,7 @@ const Reports = () => {
             title={t('reports.profit')}
             value={`${profit} ${t('common.currency')}`}
             icon={<DollarSign className="h-5 w-5" />}
-            trend={profit >= 0 ? { value: 0, isPositive: true } : { value: 0, isPositive: false }}
+            trend={profit >= 0 ? { value: 0, isPositive: true, label: t('common.comparedToYesterday') } : { value: 0, isPositive: false, label: t('common.comparedToYesterday') }}
             delay={0.3}
           />
           <StatCard
